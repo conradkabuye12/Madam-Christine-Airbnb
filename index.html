@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lyons Park Apartments | Luxury Living in Kampala</title>
+  
+  <!-- Tailwind CSS v4 -->
+  <script src="./tailwindcss.js"></script>
+  
+  <!-- Iconify -->
+  <script src="./iconify-icon.min.js"></script>
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      color: #1a1a1a;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background-color: #F6F7F9;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    h5, h6 {
+      font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .font-serif-alt {
+      font-family: "Cormorant Garamond", serif;
+    }
+
+    .font-body-alt {
+      font-family: "Lato", sans-serif;
+    }
+
+    .text-balance {
+      text-wrap: balance;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(0deg, rgba(1, 39, 41, 0.9) 0%, rgba(1, 39, 41, 0.4) 50%, rgba(1, 39, 41, 0) 100%);
+    }
+
+    .section-spacing {
+      padding-top: clamp(4rem, 8vw, 8rem);
+      padding-bottom: clamp(4rem, 8vw, 8rem);
+    }
+
+    @media (min-width: 1024px) {
+      .custom-grid-mosaic {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 1.5rem;
+      }
+      
+      .mosaic-main {
+        grid-row: span 2;
+      }
+    }
+
+    .floating-chat {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 50;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#F6F7F9]/60 backdrop-blur-md border-b border-[#DFE1E4]">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-[#012729] rounded-full flex items-center justify-center">
+          <img src="./assets/IMG_1.svg" alt="Logo Icon" class="w-6 h-6 text-[#F0F9F9]">
+        </div>
+        <div>
+          <div class="text-lg font-bold text-[#1D1F23] leading-none">Lyons Park</div>
+          <div class="text-[10px] font-medium text-[#696D72] tracking-widest uppercase">Apartments</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="#" class="text-sm font-medium text-[#1D1F23]/80 hover:text-[#012729]">Home</a>
+        <a href="#apartments" class="text-sm font-medium text-[#1D1F23]/80 hover:text-[#012729]">Apartments</a>
+        <a href="#amenities" class="text-sm font-medium text-[#1D1F23]/80 hover:text-[#012729]">Amenities</a>
+        <a href="#gallery" class="text-sm font-medium text-[#1D1F23]/80 hover:text-[#012729]">Gallery</a>
+        <a href="#location" class="text-sm font-medium text-[#1D1F23]/80 hover:text-[#012729]">Location</a>
+      </nav>
+
+      <div class="flex items-center gap-6">
+        <div class="hidden lg:flex items-center gap-2 text-[#696D72]">
+          <img src="./assets/IMG_2.svg" alt="Phone" class="w-4 h-4">
+          <span class="text-xs font-medium">Live chat</span>
+        </div>
+        <button class="bg-[#012729] text-[#F0F9F9] px-6 py-2.5 rounded-full text-sm font-medium hover:bg-[#023d40] transition-colors">
+          Book Now
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+    <img src="./assets/IMG_3.jpg" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 hero-gradient"></div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-4 lg:px-8 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center px-4 py-2 glass-card rounded-full mb-8">
+          <span class="text-[10px] font-semibold text-white tracking-widest uppercase">Welcome to Excellence</span>
+        </div>
+        <h1 class="text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-[1.1] tracking-tight">
+          Experience Luxury Living in Kampala
+        </h1>
+        <p class="text-lg md:text-xl text-white/80 mb-10 max-w-2xl">
+          Discover curated spaces designed for comfort, security, and elegance in the heart of Kira Bulindo. Your sanctuary awaits.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a 
+          href="https://www.airbnb.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-[#F9BC7B] text-[#301900] px-10 py-5 rounded-full text-sm font-bold shadow-xl hover:bg-[#f8ad5b] transition-all inline-block"
+        >
+          Book Your Stay
+       </a>
+<a href="https://www.airbnb.com/">
+  <button class="border border-white text-white px-10 py-5 rounded-full text-sm font-medium hover:bg-white/10 transition-all">
+    View Apartments
+  </button>
+</a>
+</div>
+</div>
+</div>
+
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/60">
+      <span class="text-[10px] font-bold tracking-widest uppercase">Scroll to Explore</span>
+      <img src="./assets/IMG_5.svg" alt="Scroll Down" class="w-4 h-4 animate-bounce">
+    </div>
+  </section>
+
+  <!-- Signature Apartments -->
+  <section id="apartments" class="section-spacing bg-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="mb-16">
+        <h5 class="text-[#F9BC7B] mb-4">The Residence</h5>
+        <h2 class="text-4xl md:text-5xl text-[#1D1F23] mb-6">Signature Apartments</h2>
+        <div class="w-20 h-1 bg-[#F9BC7B]"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-white rounded-lg shadow-sm border border-[#DFE1E4]/50 overflow-hidden group">
+          <div class="relative h-56 overflow-hidden">
+            <img src="./assets/IMG_6.jpg" alt="Executive Suite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 right-4 bg-[#012729] text-[#F0F9F9] px-3 py-1 rounded-full text-xs font-semibold">Available</div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-medium text-[#1D1F23] mb-4">Premium Executive Suite</h3>
+            <div class="flex items-center gap-6 mb-8">
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>3 Bedrooms</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>1 Bathroom</span>
+              </div>
+            </div>
+            <div class="pt-6 border-t border-[#DFE1E4]/50 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] font-bold text-[#696D72] uppercase tracking-widest mb-1">Rate</div>
+                <div class="text-lg font-semibold text-[#012729]">USD 100/night</div>
+            </div> 
+<a href="https://www.airbnb.com/rooms/2524440?check_in=2026-10-30&check_out=2026-11-01&photo_id=1638533568&source_impression_id=p3_6961ef2f-3056-430c-9088-d0326531a7f2_2524440_4&previous_page_section_name=1000">
+  <button class="border border-[#F9BC7B] text-[#F9BC7B] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#F9BC7B] hover:text-white transition-colors">
+    Details
+  </button>
+</a>
+</div> 
+</div> 
+</div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-lg shadow-sm border border-[#DFE1E4]/50 overflow-hidden group">
+          <div class="relative h-56 overflow-hidden">
+            <img src="./assets/IMG_8.jpg" alt="Culinary Studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 right-4 bg-[#012729] text-[#F0F9F9] px-3 py-1 rounded-full text-xs font-semibold">Available</div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-medium text-[#1D1F23] mb-4">Modern Culinary Studio</h3>
+            <div class="flex items-center gap-6 mb-8">
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>2 Bedrooms</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>1 Bathroom</span>
+              </div>
+            </div>
+            <div class="pt-6 border-t border-[#DFE1E4]/50 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] font-bold text-[#696D72] uppercase tracking-widest mb-1">Rate</div>
+                <div class="text-lg font-semibold text-[#012729]">USD 100/night</div>
+              </div> 
+<a href="https://www.airbnb.com/rooms/6968345?check_in=2027-01-08&check_out=2027-01-10&photo_id=49233775&source_impression_id=p3_25bad6da-3cc5-459a-bda8-24ff91022d18_6968345_5&previous_page_section_name=1000">
+  <button class="border border-[#F9BC7B] text-[#F9BC7B] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#F9BC7B] hover:text-white transition-colors">
+    Details
+  </button>
+</a>
+</div> 
+</div> 
+</div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-lg shadow-sm border border-[#DFE1E4]/50 overflow-hidden group">
+          <div class="relative h-56 overflow-hidden">
+            <img src="./assets/IMG_9.jpg" alt="Garden View" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 right-4 bg-[#012729] text-[#F0F9F9] px-3 py-1 rounded-full text-xs font-semibold">Available</div>
+          </div>
+          <div class="p-8">
+            <h3 class="text-xl font-medium text-[#1D1F23] mb-4">Serene Garden View</h3>
+            <div class="flex items-center gap-6 mb-8">
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>2 Bedrooms</span>
+              </div>
+              <div class="flex items-center gap-2 text-sm text-[#696D72]">
+                <img src="./assets/IMG_7.svg" alt="Check" class="w-4 h-4 text-[#F9BC7B]">
+                <span>1 Bathroom</span>
+              </div>
+            </div>
+            <div class="pt-6 border-t border-[#DFE1E4]/50 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] font-bold text-[#696D72] uppercase tracking-widest mb-1">Rate</div>
+                <div class="text-lg font-semibold text-[#012729]">USD 100/night</div>
+              </div> 
+<a href="https://www.airbnb.com/rooms/1592779813245756732?check_in=2026-12-04&check_out=2026-12-06&photo_id=2506731684&source_impression_id=p3_6bf33c4d-2baa-40a1-a4db-0dd3cf878f8f_1592779813245756732_1&previous_page_section_name=1000">
+  <button class="border border-[#F9BC7B] text-[#F9BC7B] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#F9BC7B] hover:text-white transition-colors">
+    Details
+  </button>
+</a>
+</div> 
+</div> 
+</div> 
+</div>
+
+      <div class="mt-16 p-8 border border-dashed border-[#DFE1E4] bg-[#EAECEE]/30 rounded-lg text-center">
+        <p class="text-[#696D72] italic">Rates inclusive of all utility taxes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Amenities -->
+  <section id="amenities" class="section-spacing bg-[#F6F7F9]"> 
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+          <h5 class="text-[#F9BC7B] mb-4">Designed for Comfort</h5>
+          <h2 class="text-4xl md:text-5xl text-[#1D1F23] mb-6">Premium Amenities</h2>
+          <div class="w-20 h-1 bg-[#F9BC7B] mb-8"></div>
+          <p class="text-[#696D72] text-lg mb-10">
+            At Lyons Park, we provide more than just a place to stay. We offer a lifestyle supported by world-class facilities and attentive service.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-center gap-3 font-semibold text-[#1D1F23]">
+              <img src="./assets/IMG_7.svg" alt="Check" class="w-5 h-5">
+              24/7 assistant
+            </li>
+            <li class="flex items-center gap-3 font-semibold text-[#1D1F23]">
+              <img src="./assets/IMG_7.svg" alt="Check" class="w-5 h-5">
+              Bi-weekly Linen Service
+            </li>
+            <li class="flex items-center gap-3 font-semibold text-[#1D1F23]">
+              <img src="./assets/IMG_7.svg" alt="Check" class="w-5 h-5">
+              Private Balconies
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Amenity Items -->
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_10.svg" alt="Wifi" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">High-Speed Wi-Fi</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_11.svg" alt="Parking" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Secure Parking</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_12.svg" alt="TV" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Smart TV & Streaming</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_13.svg" alt="AC" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Full Air Conditioning</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_14.svg" alt="Kitchen" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Fully Equipped Kitchen</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_15.svg" alt="Housekeeping" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Daily Housekeeping</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_16.svg" alt="Security" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">24/7 Security</span>
+          </div>
+          <div class="bg-white p-6 border border-[#DFE1E4]/50 flex items-center gap-4">
+            <img src="./assets/IMG_7.svg" alt="Power" class="w-6 h-6 text-[#F9BC7B]">
+            <span class="text-sm font-bold uppercase tracking-tight">Power Backup</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Elegant Spaces Gallery -->
+  <section id="gallery" class="section-spacing bg-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8 text-center">
+      <div class="mb-16">
+        <h5 class="text-[#F9BC7B] mb-4">Visual Journey</h5>
+        <h2 class="text-4xl md:text-5xl text-[#1D1F23] mb-6">Elegant Spaces</h2>
+        <div class="w-20 h-1 bg-[#F9BC7B] mx-auto"></div>
+      </div>
+
+      <div class="custom-grid-mosaic mb-12">
+        <div class="mosaic-main rounded-lg overflow-hidden h-[400px] lg:h-[700px]">
+          <img src="./assets/IMG_17.jpg" alt="Main Gallery" class="w-full h-full object-cover">
+        </div>
+        <div class="rounded-lg overflow-hidden h-[338px]">
+          <img src="./assets/IMG_18.jpg" alt="Gallery 2" class="w-full h-full object-cover">
+        </div>
+        <div class="rounded-lg overflow-hidden h-[338px]">
+          <img src="./assets/IMG_19.jpg" alt="Gallery 3" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+     <a href="https://lyonsparkapartments.carrd.co/">
+  <button class="border border-[#DFE1E4] text-[#1D1F23] px-12 py-4 rounded-full text-sm font-medium hover:bg-[#F6F7F9] transition-colors"> 
+    Explore Full Gallery 
+  </button>
+</a>
+</div> 
+</section>
+
+  <!-- Testimonials -->
+  <section class="section-spacing bg-[#012729]">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+        <div>
+          <h5 class="text-[#F9BC7B] mb-4">Testimonials</h5>
+          <h2 class="text-4xl md:text-5xl text-white">What Our Guests Say</h2>
+        </div>
+        <div class="bg-white/10 backdrop-blur-md p-4 rounded-lg border border-white/10 flex items-center gap-4">
+          <div class="text-right">
+            <div class="text-white font-bold text-sm">Excellent 4.5/5</div>
+            <div class="text-white/60 text-xs">Based on 62 reviews</div>
+          </div>
+          <div class="flex -space-x-3">
+            <div class="w-10 h-10 rounded-full border-2 border-[#012729] bg-[#EAECEE]"></div>
+            <div class="w-10 h-10 rounded-full border-2 border-[#012729] bg-[#EAECEE]"></div>
+            <div class="w-10 h-10 rounded-full border-2 border-[#012729] bg-[#EAECEE]"></div>
+            <div class="w-10 h-10 rounded-full border-2 border-[#012729] bg-[#EAECEE]"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <div class="bg-white/50 backdrop-blur-md p-8 rounded-lg shadow-lg">
+          <div class="flex gap-1 mb-6">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+          </div>
+          <p class="text-[#1D1F23]/80 italic mb-8 leading-relaxed">
+            "If you're looking for a great place to call home, look no further than Lyons park apartments. I highly recommend it to anyone looking for a comfortable, convenient, and community-driven living experience. 5 stars isn't enough - I'd give it 10 stars if I could"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 bg-[#012729]/10 rounded-full flex items-center justify-center font-bold text-[#012729]">S</div>
+            <div>
+              <div class="text-sm font-bold text-[#1D1F23]">Hassan Sammy</div>
+              <div class="text-xs text-[#696D72]">September 2024</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="bg-white/50 backdrop-blur-md p-8 rounded-lg shadow-lg">
+          <div class="flex gap-1 mb-6">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+          </div>
+          <p class="text-[#1D1F23]/80 italic mb-8 leading-relaxed">
+            "Beautiful apartments with a touch of class. The hospitality is great. The ambience is great. And you have value for money"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 bg-[#012729]/10 rounded-full flex items-center justify-center font-bold text-[#012729]">D</div>
+            <div>
+              <div class="text-sm font-bold text-[#1D1F23]">Daniel Sengooba</div>
+              <div class="text-xs text-[#696D72]">July 2024</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="bg-white/50 backdrop-blur-md p-8 rounded-lg shadow-lg">
+          <div class="flex gap-1 mb-6">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_20.svg" class="w-4 h-4" alt="Star">
+            <img src="./assets/IMG_21.svg" class="w-4 h-4" alt="Star">
+          </div>
+          <p class="text-[#1D1F23]/80 italic mb-8 leading-relaxed">
+            "It's an amazing and wonderful place which can make u comfortable
+It has a good location which accessible and also the rooms are extremely good"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 bg-[#012729]/10 rounded-full flex items-center justify-center font-bold text-[#012729]">E</div>
+            <div>
+              <div class="text-sm font-bold text-[#1D1F23]">Webale Ivan</div>
+              <div class="text-xs text-[#696D72]">August 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & FAQ -->
+  <section id="location" class="section-spacing bg-[#F6F7F9]">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+        <!-- Location -->
+        <div>
+          <h5 class="text-[#F9BC7B] mb-4">Location</h5>
+          <h2 class="text-4xl text-[#1D1F23] mb-6">Kira Bulindo, Kampala</h2>
+          <div class="w-20 h-1 bg-[#F9BC7B] mb-8"></div>
+          <p class="text-[#696D72] mb-10 leading-relaxed">
+            Situated in a serene and secure neighborhood, Lyons Park offers easy access to major business hubs while maintaining a peaceful residential atmosphere. It is also just a 10-minute drive from the Uganda Martyrs Shrine Namugongo, one of Uganda's most significant historical and religious landmarks, making it an ideal stay for both business and leisure travelers.
+          </p>
+          
+          <div class="bg-white border border-[#DFE1E4] rounded-lg overflow-hidden shadow-md">
+            <div class="bg-[#EAECEE]/50 h-[300px] flex flex-col items-center justify-center p-8 text-center">
+              <div class="w-24 h-24 bg-white rounded-full shadow-2xl flex items-center justify-center mb-6">
+                <img src="./assets/IMG_22.svg" alt="Map Pin" class="w-12 h-12 text-[#F9BC7B]">
+              </div>
+              <h4 class="text-lg font-bold uppercase tracking-widest mb-2">Lyons Park Apartments</h4>
+              <p class="text-sm text-[#696D72] mb-6">Kira Bulindo Road, Kampala, Uganda</p>
+              <a href="https://www.google.com/maps/dir//Lyons+Park+Apartments,+Kira+Bulindo+Road,+Hajji+Kawoya+Kasule+Road,+Bulindo+Kira+UG,+00000,+Kampala/@0.2918673,32.6390483,15z/data=!4m8!4m7!1m0!1m5!1m1!1s0x177db7628d06fcbf:0x4cc2c8ebd52e7101!2m2!1d32.645979!2d0.4247736?entry=ttu&g_ep=EgoyMDI2MDkwOS4wIKXMDSoASAFQAw%3D%3D">
+  <button class="flex items-center gap-2 bg-white border border-[#D4D6DA] px-6 py-2.5 rounded text-sm font-medium hover:bg-gray-50 transition-colors"> 
+    Get Directions 
+    <img src="./assets/IMG_23.svg" alt="External Link" class="w-4 h-4"> 
+  </button>
+</a>
+</div> 
+</div> 
+</div>
+
+        <!-- FAQ -->
+        <div>
+          <h5 class="text-[#F9BC7B] mb-4">Questions</h5>
+          <h2 class="text-4xl text-[#1D1F23] mb-6">Frequently Asked</h2>
+          <div class="w-20 h-1 bg-[#F9BC7B] mb-8"></div>
+          
+          <div class="space-y-4">
+            <!-- FAQ 1 -->
+            <div class="bg-white border border-[#F9BC7B]/30 p-6 rounded">
+              <div class="flex justify-between items-start mb-4">
+                <h4 class="text-lg font-medium uppercase leading-tight">What is the check-in and check-out policy?</h4>
+                <img src="./assets/IMG_5.svg" alt="Chevron" class="w-4 h-4 rotate-180">
+              </div>
+              <p class="text-[#696D72] text-sm leading-relaxed">
+                Standard check-in is at 2:00 PM and check-out is at 11:00 AM. Early check-in or late check-out may be available upon request and depending on occupancy.
+              </p>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="bg-white border border-[#DFE1E4]/50 p-6 rounded flex justify-between items-center">
+              <h4 class="text-lg font-medium uppercase">Are the apartments suitable for long-term stays?</h4>
+              <img src="./assets/IMG_5.svg" alt="Chevron" class="w-4 h-4">
+            </div>
+            <!-- FAQ 3 -->
+            <div class="bg-white border border-[#DFE1E4]/50 p-6 rounded flex justify-between items-center">
+              <h4 class="text-lg font-medium uppercase">Is there on-site security?</h4>
+              <img src="./assets/IMG_5.svg" alt="Chevron" class="w-4 h-4">
+            </div>
+            <!-- FAQ 4 -->
+            <div class="bg-white border border-[#DFE1E4]/50 p-6 rounded flex justify-between items-center">
+              <h4 class="text-lg font-medium uppercase">How do I confirm my booking via WhatsApp?</h4>
+              <img src="./assets/IMG_5.svg" alt="Chevron" class="w-4 h-4">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservations CTA -->
+  <section class="section-spacing bg-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="bg-[#012729] rounded-lg overflow-hidden relative flex flex-col lg:flex-row">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-[#F9BC7B]/10 hidden lg:block"></div>
+        
+        <div class="p-12 lg:p-24 lg:w-3/5 relative z-10">
+          <h5 class="text-[#F9BC7B] mb-6 tracking-[5px]">Reservations</h5>
+          <h2 class="text-4xl md:text-6xl text-white mb-8 leading-tight">Ready to Begin Your Luxury Stay?</h2>
+          <p class="text-white/70 text-lg mb-12">Secure your premium apartment today.</p>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+            <div>
+              <div class="text-[10px] font-bold text-[#F9BC7B] uppercase mb-4">Direct Line</div>
+              <div class="flex items-center gap-3 text-white">
+                <img src="./assets/IMG_2.svg" alt="Phone" class="w-5 h-5 text-[#F9BC7B]">
+                <span class="text-lg font-semibold">+256760626519</span>
+              </div>
+            </div>
+            <div>
+              <div class="text-[10px] font-bold text-[#F9BC7B] uppercase mb-4">Inquiries</div>
+              <div class="flex items-center gap-3 text-white">
+                <img src="./assets/IMG_25.svg" alt="Mail" class="w-5 h-5 text-[#F9BC7B]">
+                <span class="text-lg font-semibold lowercase">staylyonspark@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-8 lg:p-12 lg:w-2/5 flex items-center justify-center relative z-10">
+          <div class="bg-white p-10 rounded-lg shadow-2xl w-full max-w-md text-center">
+            <div class="w-16 h-16 bg-[#25D366]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+              <img src="./assets/IMG_24.svg" alt="Chat" class="w-8 h-8 text-[#25D366]">
+            </div>
+            <h3 class="text-2xl font-medium text-[#1D1F23] mb-4">AI Powered chatbot</h3>
+            <p class="text-[#696D72] text-sm mb-10 leading-relaxed">
+              Chat with our AI assistant for instant answers about our apartments, amenities, location, pricing, availability, check-in, and everything you need to know.
+            </p>
+            <button class="w-full bg-[#25D366] text-white py-5 rounded-full font-bold flex items-center justify-center gap-3 hover:bg-[#20ba5a] transition-colors">
+              <img src="./assets/IMG_24.svg" alt="Chat" class="w-6 h-6">
+              Chat with our AI Assistant
+            </button>
+            <div class="mt-4 text-[10px] text-[#696D72]">Average response time: instant</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#F6F7F9] pt-20 pb-10 border-t border-[#DFE1E4]">
+    <div class="max-w-7xl mx-auto px-4 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+        <div>
+          <h4 class="text-lg font-bold text-[#1D1F23] mb-6">Lyons Park Apartments</h4>
+          <p class="text-[#696D72] text-sm leading-relaxed">
+            Experience the pinnacle of luxury living in Kira Bulindo. Modern architecture meets serene comfort in our premium apartment units, designed for an elevated lifestyle.
+          </p>
+        </div>
+        
+        <div>
+          <h6 class="text-[#696D72] text-xs mb-6">Quick Links</h6>
+          <ul class="space-y-4">
+            <li><a href="#apartments" class="text-sm font-medium text-[#1D1F23] hover:text-[#012729]">Apartments</a></li>
+            <li><a href="#amenities" class="text-sm font-medium text-[#1D1F23] hover:text-[#012729]">Amenities</a></li>
+            <li><a href="#gallery" class="text-sm font-medium text-[#1D1F23] hover:text-[#012729]">Gallery</a></li>
+            <li><a href="#reviews" class="text-sm font-medium text-[#1D1F23] hover:text-[#012729]">Reviews</a></li>
+            <li><a href="#faq" class="text-sm font-medium text-[#1D1F23] hover:text-[#012729]">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="text-[#696D72] text-xs mb-6">Contact Us</h6>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <img src="./assets/IMG_22.svg" alt="Map" class="w-4 h-4 mt-1">
+              <span class="text-sm text-[#1D1F23]">Kira Bulindo, Kampala<br>Uganda</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <img src="./assets/IMG_2.svg" alt="Phone" class="w-4 h-4">
+              <span class="text-sm text-[#1D1F23]">+256 760626519</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <img src="./assets/IMG_25.svg" alt="Mail" class="w-4 h-4">
+              <span class="text-sm text-[#1D1F23]">lyonsparkapartments@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h6 class="text-[#696D72] text-xs mb-6">Follow Us</h6>
+          <div class="flex gap-3">
+           <a href="https://www.tiktok.com/@lyonsparkapartments2026" class="w-8 h-8 bg-[#EAECEE] rounded-full flex items-center justify-center hover:bg-[#012729] hover:text-white transition-all">
+  <img src="./assets/tiktok.svg" alt="TikTok" class="w-4 h-4">
+</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-[#DFE1E4] flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-xs text-[#696D72]">© 2026 Lyons Park Apartments. All rights reserved.</p>
+        <div class="flex gap-8">
+          <a href="#" class="text-xs text-[#696D72] hover:text-[#1D1F23]">Privacy Policy</a>
+          <a href="#" class="text-xs text-[#696D72] hover:text-[#1D1F23]">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chat Button -->
+  <div class="floating-chat">
+    <button class="w-16 h-16 bg-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform">
+      <img src="./assets/IMG_4.svg" alt="Chat" class="w-8 h-8">
+    </button>
+  </div>
+
+</body>
+</html>
